@@ -21,7 +21,7 @@ layers:
   - {t: K, h: RCTRL}
   - {t: L, h: LALT}
   - {t: ;, h: RGUI}
-  - LSHFT
+  - DEL
   - Z
   - X
   - C
