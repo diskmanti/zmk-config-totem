@@ -118,16 +118,16 @@ layers:
   - {type: held}
   - ''
   Nav:
-  - '&bootloader'
+  - BOOT
   - ''
   - ''
   - ''
   - ''
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_UP'
-  - '&mmv MOVE_RIGHT'
-  - '&bootloader'
+  - M ←
+  - M ↓
+  - M ↑
+  - M →
+  - BOOT
   - Ctl+A
   - ''
   - ''
@@ -144,8 +144,8 @@ layers:
   - Ctl+C
   - Ctl+V
   - ''
-  - '&mkp LCLK'
-  - '&mkp RCLK'
+  - L Click
+  - R Click
   - ''
   - ''
   - ''
