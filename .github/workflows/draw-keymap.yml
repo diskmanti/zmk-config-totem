@@ -7,6 +7,7 @@ on:
     paths:
       - "config/totem.keymap"
       - "config/boards/shields/totem/totem-layouts.dtsi"
+      - "keymap_drawer.config.yaml"
       - ".github/workflows/draw-keymap.yml"
 
 permissions:
@@ -28,8 +29,8 @@ jobs:
       - name: Draw keymap
         run: |
           mkdir -p keymap-drawer
-          keymap parse -z config/totem.keymap > keymap-drawer/totem.yaml
-          keymap draw --dts-layout config/boards/shields/totem/totem-layouts.dtsi \
+          keymap -c keymap_drawer.config.yaml parse -z config/totem.keymap > keymap-drawer/totem.yaml
+          keymap -c keymap_drawer.config.yaml draw --dts-layout config/boards/shields/totem/totem-layouts.dtsi \
             keymap-drawer/totem.yaml > keymap-drawer/totem.svg
 
       - name: Commit drawing

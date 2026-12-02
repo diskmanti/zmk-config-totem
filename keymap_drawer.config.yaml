@@ -1,0 +1,9 @@
+parse_config:
+  raw_binding_map:
+    "&bootloader": BOOT
+    "&mmv MOVE_LEFT": "M ←"
+    "&mmv MOVE_DOWN": "M ↓"
+    "&mmv MOVE_UP": "M ↑"
+    "&mmv MOVE_RIGHT": "M →"
+    "&mkp LCLK": L Click
+    "&mkp RCLK": R Click
