@@ -76,7 +76,7 @@ layers:
   - ''
   - {t: BSPC, type: held}
   - RET
-  - ''
+  - {t: ▽, type: trans}
   - ''
   Num:
   - F1
@@ -113,7 +113,7 @@ layers:
   - F11
   - ''
   - ''
-  - BSPC
+  - {t: ▽, type: trans}
   - ''
   - {type: held}
   - ''
